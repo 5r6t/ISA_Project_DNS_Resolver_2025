@@ -87,33 +87,34 @@ and then client.py. More in [Documentation](manual.pdf).
 
 # Evaluation (19.5/20 points)
 ```
-Strohá dokumentace
-Informativní README
-Modulární kód
-S pomocí programu se podařilo úspěšně překládat doménová jmén
-Podařilo úspěšně filtrovat domény
-Program se úspěšně vypořádal s promíchanými odpověďmi bez filtrace
-Program se úspěšně vypořádal s promíchanými odpověďmi s filtrací
-Program úspěšně filtruje subdomény
-Úspěšně přeložen 1 dotaz
-Úspěšně přeloženy 4 dotazy
-Úspěšně přeložen 1 nefiltrovaný dotaz
-Úspěšně přeloženy 4 nefiltrované dotazy
-Neúspěšný test bezodpovedi.query.merlin.fit.vutbr.cz
+Sparse documentation
+Informative README
+Modular code
+With the help of the program, domain names were successfully translated
+Domains were successfully filtered
+The program successfully handled shuffled responses without filtering
+The program successfully handled shuffled responses with filtering
+The program successfully filters subdomains
+Successfully translated 1 query
+Successfully translated 4 queries
+Successfully translated 1 unfiltered query
+Successfully translated 4 unfiltered queries
+Failed test bezodpovedi.query.merlin.fit.vutbr.cz
 OK_bezodpovedi.query.kazi.fit.vutbr.cz
 OK_bezodpovedi.query.eva.fit.vutbr.cz
 OK_bezodpovedi.query.www.fit.vutbr.cz
-Neúspěšný test yoyo-bezodpovedi: chyba při zpracování dotazu, který má být filtrovaný
+Failed test yoyo-bezodpovedi: error while processing a query that is supposed to be filtered
 OK_yoyo-bezodpovedi.query.kazi.fit.vutbr.cz
 OK_yoyo-bezodpovedi.query.eva.fit.vutbr.cz
 OK_yoyo-bezodpovedi.query.www.fit.vutbr.cz
 OK_subdomeny
-Dotaz úspěšně odfiltrován
-Dotaz úspěšně odfiltrován
-Dotaz úspěšně odfiltrován
-Dobrá rychlost programu
+Query successfully filtered out
+Query successfully filtered out
+Query successfully filtered out
+Good program speed
 ```
-## LICENSE
+
+## License
 Any files not created by Jaroslav Mervart are governed by their own licenses and must be used accordingly.
 
 This project is licensed under the GNU General Public License v3.0 or later.
